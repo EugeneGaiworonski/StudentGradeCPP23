@@ -1,0 +1,66 @@
+# Временные файлы и кэш Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# Папки сборки (Debug, Release, x64, x86)
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Скомпилированные модули C++20/23 (MSVC, GCC, Clang)
+*.ifc
+*.ifc.dt
+*.ifc.d.json
+*.pcm
+*.gcm
+gcm.cache/
+
+# Промежуточные файлы компиляции и линковки
+*.obj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Исполняемые файлы и библиотеки
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.idb
+
+# Папки сборки CMake / Linux (на случай кроссплатформенной сборки)
+build/
+cmake-build-*/
+a.out
